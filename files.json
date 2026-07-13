@@ -5,6 +5,11 @@
     "image": "Bare Bones.png"
   },
   {
+    "name": "Chaos Emerald",
+    "file": "Chaos Emerald.mcpack",
+    "image": "Chaos Emerald.png"
+  },
+  {
     "name": "Dark Mode",
     "file": "Dark Mode.mcpack",
     "image": "Dark Mode.png"
